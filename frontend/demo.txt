@@ -1,0 +1,39 @@
+TRAVEL BOOKING CONFIRMATION
+
+Traveler Name: Purva Potbhare
+Booking Reference: TF-AI-2026-DELGOA
+
+Flight Details:
+Airline: IndiGo
+Flight Number: 6E 204
+From: Delhi Indira Gandhi International Airport
+To: Goa Manohar International Airport
+Departure Date: 2026-06-14
+Departure Time: 08:30 AM
+Arrival Date: 2026-06-14
+Arrival Time: 11:05 AM
+Seat: 12A
+Baggage: 15 kg check-in, 7 kg cabin
+
+Hotel Booking:
+Hotel Name: Casa Azul Beach Resort
+Destination: Goa, India
+Address: Candolim Beach Road, North Goa
+Check-in Date: 2026-06-14
+Check-in Time: 02:00 PM
+Check-out Date: 2026-06-18
+Check-out Time: 11:00 AM
+Room Type: Deluxe Sea View Room
+Guests: 2 Adults
+
+Return Flight:
+Airline: Air India Express
+Flight Number: IX 622
+From: Goa Manohar International Airport
+To: Delhi Indira Gandhi International Airport
+Departure Date: 2026-06-18
+Departure Time: 07:15 PM
+Arrival Time: 09:55 PM
+
+Special Notes:
+Prefer beach activities, local food, relaxed sightseeing, cafes, and sunset points.
